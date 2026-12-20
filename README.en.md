@@ -1,52 +1,61 @@
 # Quality AI Writing
 
-A review framework for plans, reviews, reports, decision memos, READMEs, and technical documentation in Chinese or English.
+> A pre-sign review standard, three-line audit workflow, and de-identified case library for high-stakes knowledge-work documents.
 
-Before a knowledge-work document carries an author's name, it should make its question, judgment, evidence, and boundary clear. This repository maintains standards, revision cases, source notes, and small tools for that review.
+In investment memos, policy/industry research, project proposals, implementation guides, and decision briefs, the most damaging failures are rarely surface-level “AI prose.” They are **conflated definitions, unsupported extrapolations, cross-document number mismatches, and unclear decisions**. This repository packages a maintainable standard, concise methodology notes, fictional/de-identified before-and-after cases, and vendor-neutral Agent Skills.
 
 For project status, scope, feedback, and public-material boundaries, see [`STATUS.md`](STATUS.md).
 
-## Sources and their use
+---
 
-The repository gives priority to traceable primary texts, established writing works, authors' own essays, published institutional guidance, and signed articles in formal publications or established media. The [Chinese source index](traditions/chinese-style-sources.md) records each Chinese source, its publication or access route, and how this repository uses it.
+## 30-second example: what “de-AI-ing” misses
 
-Sources help identify a writing problem. They do not replace fact checking or professional judgment. Quotations, repository paraphrases, and repository rules are labeled separately; no rule here claims to speak for any one author or source.
+| AI Draft (smooth prose, no typos) | After Three-Line & Boundary Review |
+| --- | --- |
+| “The company holds RMB 120M in orders inside a 28% CAGR sector. Earnings should grow 25%+ annually for three years; recommend immediate IC approval.” | **Hold pending verification.** Splits RMB 38M binding contracts from RMB 82M non-binding letters of intent; surfaces 64% single-customer concentration and RMB 45M planned CapEx; blocks jumping from sector CAGR to single-company profit forecasts. |
 
-## Scope
+See the full fictional case: [`2026-12-20-investment-dd-veto`](cases/2026-12-20-investment-dd-veto.md).
 
-Use the framework to draft, revise, or review knowledge-work documents. It does not replace fact verification, domain review, legal or compliance review, or the author's responsibility for what they sign.
+---
 
-## Contents
+## High-stakes workflow guide
 
-- A maintainable review standard, principle notes, and process notes
-- Fictional or de-identified before-and-after revision cases
-- Source descriptions, necessary short quotations, and paraphrases
-- Installable review skills and validation scripts
+| Document type | Start here | Primary risk caught |
+| --- | --- | --- |
+| **Investment / Commercial DD** | [`claim-evidence-boundary.md`](notes/claim-evidence-boundary.md) · [`three-line-audit`](skills/three-line-audit/) | Binding vs. non-binding metrics, omitted counter-evidence, ungrounded forecasts |
+| **Policy & Industry Research** | [`document-roles-and-scope.md`](notes/document-roles-and-scope.md) · [`evidence-ladder.md`](notes/evidence-ladder.md) | Pilot-to-industry extrapolation, valid-but-inapplicable sources |
+| **Multi-File Proposals & Guides** | [`three-line-review.md`](notes/three-line-review.md) · [`three-line-audit`](skills/three-line-audit/) | Summary vs. table budget mismatches, document-role drift, partial edits |
+| **Executive / Public Briefs** | [`two-layer-writing.md`](notes/two-layer-writing.md) · [`pre-sign-review`](skills/pre-sign-review/) | Dense jargon burying the decision; split into executive layer + technical annex |
 
-The repository excludes identifiable client, employer, or project material, unpublished drafts, and unredacted working records. Keep local drafts in [`inbox/`](inbox/); that directory is not versioned.
+## Core design principles
 
-## The place of “de-AI-ing”
+- **Three-line separation:** Fact, reasoning, and prose are reviewed independently. Clean formatting or zero banned-word hits never prove factual accuracy or logical validity.
+- **Claim–evidence–boundary matrix:** Key claims pair an evidence tier (L1–L4) with what the evidence proves, what it *cannot* prove, failure conditions, and open checks.
+- **Document-role discipline:** Research reports explain mechanisms; guides state requirements; proposals commit scope and budgets—never blur their authority.
+- **Two-layer writing & stopping rules:** Pair a crisp decision-ready main text with a verifiable technical annex, and stop revising once new checks no longer change judgment, structure, or action.
+- **Role of de-AI-ing:** Remove hollow filler without deleting essential terms, numbers, conditions, or owners.
 
-Stock phrasing, translationese, and vague connectors are prose problems. This framework also checks judgment, reasoning, sources, claim strength, selection, and fit for the reader. Do not remove necessary terms, conditions, numbers, or responsible parties merely to make prose sound less machine-generated.
+## Scope & privacy boundaries
+
+Applicable to Chinese and English knowledge-work documents. It **does not** replace primary fact checking, domain review, legal/compliance sign-off, or the author’s responsibility for what they sign.
+
+Identifiable client, employer, or project materials, unpublished drafts, and unredacted working records are strictly excluded. Keep local drafts inside [`inbox/`](inbox/) (gitignored).
 
 ## Repository map
 
 | Path | Contents |
 |---|---|
-| [`STANDARD.md`](STANDARD.md) | The complete pre-sign review standard |
-| [`principles/`](principles/) | Eight review dimensions: definition, questions, common problems, and repairs |
-| [`notes/`](notes/) | Short notes on drafting, structure, reasoning, revision, and readers |
-| [`cases/`](cases/) | Fictional or de-identified revision cases |
-| [`traditions/`](traditions/) | Source descriptions and writing references |
-| [`skills/`](skills/) | Pre-sign review, prose signals, mock reader, and case-intake skills |
-| [`scripts/`](scripts/) | Case validation and heuristic scans |
+| [`STANDARD.md`](STANDARD.md) | Complete pre-sign standard (risk tiers, veto scan, 8 dimensions, high-stakes gates, stop rules) |
+| [`principles/`](principles/) | Eight review dimensions: definitions, diagnostic questions, common failures, repairs |
+| [`notes/`](notes/) | 18 concise methodology notes (incl. three-line review, claim-evidence-boundary, document roles, two-layer writing) |
+| [`cases/`](cases/) | 15 fictional or de-identified before-and-after revision cases |
+| [`traditions/`](traditions/) | 19 traceable Chinese and English source notes |
+| [`skills/`](skills/) | 5 vendor-neutral Agent Skills: `pre-sign-review`, `three-line-audit`, `ai-prose-detect`, `mock-reader`, `case-intake` |
+| [`scripts/`](scripts/) | Case schema validation, dimension coverage, and advisory prose-signal scans |
 
-## Using the repository
+## Using & validating locally
 
-1. Read [`STANDARD.md`](STANDARD.md) to set the document's purpose, reader, and risk.
-2. For consequential documents, do a veto scan first and then review the eight dimensions.
-3. Use a skill for a focused check. To add a case, de-identify it locally first and follow [`MAINTENANCE.md`](MAINTENANCE.md).
-4. Run local checks:
+Copy any directory under `skills/` into your Agent's skills directory (Cursor, Codex, Antigravity, etc.), then run:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -58,11 +67,12 @@ python scripts/case_coverage.py
 
 | Item | Current value |
 |---|---|
-| Version | `0.8.1` |
-| Cases | 11 |
+| Version | `1.0.0` |
+| Cases | 15 |
+| Method notes | 18 |
 | Source and writing references | 19 |
-| Skills | 4 |
-| Last revision | 2026-07-29: Chinese source index and public Chinese-copy review |
+| Skills | 5 |
+| Last revision | 2026-12-20: Three-line audit, claim–evidence–boundary, document roles, two-layer writing, and 4 fictional cases |
 
 See [`CHANGELOG.md`](CHANGELOG.md) for revisions and [`MAINTENANCE.md`](MAINTENANCE.md) for intake and maintenance rules.
 

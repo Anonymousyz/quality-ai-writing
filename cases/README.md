@@ -15,5 +15,9 @@
 | [2026-07-21-uniform-rhythm](2026-07-21-uniform-rhythm.md) | qi, stale-words | 同构句式过多 |
 | [2026-07-21-translationese](2026-07-21-translationese.md) | decorum, qi | 翻译腔遮住主体和动作 |
 | [2026-07-21-en-overclaim](2026-07-21-en-overclaim.md) | proportion, stale-words | 英文试点说明过度声称 |
+| [2026-12-20-investment-dd-veto](2026-12-20-investment-dd-veto.md) | sources, proportion, logic | 投研尽调混淆意向与收入并外推盈利 |
+| [2026-12-20-ai-research-scope-jump](2026-12-20-ai-research-scope-jump.md) | logic, proportion, intent | 头部试点指标外推全行业降本与替代 |
+| [2026-12-20-multi-doc-inconsistency](2026-12-20-multi-doc-inconsistency.md) | sources, selection, decorum | 多文件预算口径打架与文种越位 |
+| [2026-12-20-two-layer-plain-rewrite](2026-12-20-two-layer-plain-rewrite.md) | stale-words, qi, selection, decorum | 抽象套话改写为公共正文 + 专业附件双层结构 |
 
 入库规则见 [维护说明](../MAINTENANCE.md) 和 [案例入库技能](../skills/case-intake/SKILL.md)。覆盖检查：`python scripts/case_coverage.py`。

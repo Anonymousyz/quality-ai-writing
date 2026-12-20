@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.0.0] - 2026-12-20
+
+### Added
+- 方法短注（`notes/`）：`three-line-review.md`（三线分审与可审计汇报表）、`claim-evidence-boundary.md`（主张—证据—边界六列表与 L1–L4 证据评级）、`document-roles-and-scope.md`（文种职责、四不混淆与多文件一致性）、`two-layer-writing.md`（公共正文 + 专业附件双层写法、白话逻辑审校与停止条件）。
+- 虚构判例（`cases/`，累计 15 篇）：`2026-12-20-investment-dd-veto`、`2026-12-20-ai-research-scope-jump`、`2026-12-20-multi-doc-inconsistency`、`2026-12-20-two-layer-plain-rewrite`。
+- 技能：`skills/three-line-audit/`（高后果长文档、投研尽调与多文件交付三线分审技能）。
+
+### Changed
+- `STANDARD.md` 升级至 `1.0.0`：纳入三档检查等级（轻量 / 正式 / 重大）、高后果长文档附加门与停止条件。
+- `skills/pre-sign-review/SKILL.md`：增加重大稿分流联动 `three-line-audit`、同类扫描及双层写法提示。
+- 重构中英文 `README.md` / `README.en.md`：增加 30 秒前后对照微示例、高后果场景速查表与通用 Agent Skills 安装说明，同步更新 `STATUS.md`。
+
 ## [0.8.1] - 2026-07-29
 
 ### Changed

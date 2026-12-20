@@ -1,6 +1,6 @@
 # 方法短注
 
-本目录补充写前、结构、论证、修改、读者与场景的可复查方法。它们服务于 [八个维度](../STANDARD.md)，不记录个人项目流程或未公开材料。
+本目录补充写前、结构、论证、审计、修改、读者与场景的可复查方法。它们服务于 [八个维度](../STANDARD.md)，不记录个人项目流程或未公开材料。
 
 | 文件 | 用途 |
 |---|---|
@@ -18,3 +18,7 @@
 | [evidence-ladder.md](evidence-ladder.md) | 调整证据与声称强度 |
 | [cars-intro.md](cars-intro.md) | 研究开篇的 CARS 参照 |
 | [english-knowledge-prose.md](english-knowledge-prose.md) | 英文知识工作写作复查 |
+| [three-line-review.md](three-line-review.md) | 事实、推理、文风三线分审与可审计汇报表 |
+| [claim-evidence-boundary.md](claim-evidence-boundary.md) | 主张—证据—边界六列表与四级证据评级 |
+| [document-roles-and-scope.md](document-roles-and-scope.md) | 文种职责、层级边界、四不混淆与多文件一致性 |
+| [two-layer-writing.md](two-layer-writing.md) | 公共正文 + 专业附件双层写法、白话逻辑审校与停止条件 |
