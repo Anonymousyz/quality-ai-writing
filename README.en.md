@@ -30,7 +30,7 @@ See the full fictional case: [`2026-12-20-investment-dd-veto`](cases/2026-12-20-
 ## Core design principles
 
 - **Three-line separation:** Fact, reasoning, and prose are reviewed independently. Clean formatting or zero banned-word hits never prove factual accuracy or logical validity.
-- **Claim–evidence–boundary matrix:** Key claims pair an evidence tier (L1–L4) with what the evidence proves, what it *cannot* prove, failure conditions, and open checks.
+- **Claim–evidence–boundary matrix:** Key claims pair a source tier (A–D) with what the evidence proves, what it *cannot* prove, failure conditions, and open checks.
 - **Document-role discipline:** Research reports explain mechanisms; guides state requirements; proposals commit scope and budgets—never blur their authority.
 - **Two-layer writing & stopping rules:** Pair a crisp decision-ready main text with a verifiable technical annex, and stop revising once new checks no longer change judgment, structure, or action.
 - **Role of de-AI-ing:** Remove hollow filler without deleting essential terms, numbers, conditions, or owners.

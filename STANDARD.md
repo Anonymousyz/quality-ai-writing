@@ -68,7 +68,7 @@
 投研尽调、行业与政策研究、建设指南及多文件项目交付，在通用八维之外增设三项检查：
 
 1. **三线分审与同类扫描**：事实、推理、文风三条线分开判定，脚本无报错或禁用词零命中不能替代实质审查；修一处问题须扫描全文及关联文件同类表述（见 [three-line-review.md](notes/three-line-review.md)）。
-2. **主张—证据—边界**：核心主张须说清依据等级（L1–L4）、可证明范围、不能证明的内容、不成立条件与待核事项（见 [claim-evidence-boundary.md](notes/claim-evidence-boundary.md)）。
+2. **主张—证据—边界**：核心主张须说清依据等级（A–D）、可证明范围、不能证明的内容、不成立条件与待核事项（见 [claim-evidence-boundary.md](notes/claim-evidence-boundary.md)）。
 3. **文种职责与多文件一致性**：遵守“四不混淆”，区分研究报告、指南、编制说明和项目方案职责，核对摘要、正文、表格与附件间的数字、口径和编号同步（见 [document-roles-and-scope.md](notes/document-roles-and-scope.md)）。
 
 面对跨背景决策读者时，可采用“公共正文 + 专业附件”双层写法（见 [two-layer-writing.md](notes/two-layer-writing.md)）。

@@ -3,7 +3,7 @@
 ## [1.0.0] - 2026-12-20
 
 ### Added
-- 方法短注（`notes/`）：`three-line-review.md`（三线分审与可审计汇报表）、`claim-evidence-boundary.md`（主张—证据—边界六列表与 L1–L4 证据评级）、`document-roles-and-scope.md`（文种职责、四不混淆与多文件一致性）、`two-layer-writing.md`（公共正文 + 专业附件双层写法、白话逻辑审校与停止条件）。
+- 方法短注（`notes/`）：`three-line-review.md`（三线分审与可审计汇报表）、`claim-evidence-boundary.md`（主张—证据—边界六列表与 A–D 来源四级评级）、`document-roles-and-scope.md`（文种职责、四不混淆与多文件一致性）、`two-layer-writing.md`（公共正文 + 专业附件双层写法、白话逻辑审校与停止条件）。
 - 虚构判例（`cases/`，累计 15 篇）：`2026-12-20-investment-dd-veto`、`2026-12-20-ai-research-scope-jump`、`2026-12-20-multi-doc-inconsistency`、`2026-12-20-two-layer-plain-rewrite`。
 - 技能：`skills/three-line-audit/`（高后果长文档、投研尽调与多文件交付三线分审技能）。
 
